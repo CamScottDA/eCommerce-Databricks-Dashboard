@@ -1,12 +1,13 @@
 # E-Commerce Analytics Dashboard (Databricks SQL)
 
+> Part of [Cameron Scott's BI portfolio](https://github.com/CamScottDA).
+
 A 4-page analytics dashboard built in Databricks SQL to evaluate business performance, key drivers, customer cohorts, and customer delivery experience.
 
 ## Tableau Public (Interactive)
-Tableau Dashboard (Drivers + Geo):
-[https://public.tableau.com/app/profile/cameron.scott3127/vizzes]
+[Open the E-Commerce Drivers dashboard on Tableau Public](https://public.tableau.com/app/profile/cameron.scott3127/viz/E-CommerceDriversDashboardSimple/DriversDashboard)
 
-**Note:** The Tableau workbook includes a **Geo Analysis** dashboard. Use the in-dashboard navigation button to switch from the Drivers view to Geo. For this project, I put together a quick and simple dashboard.
+**Note:** The Tableau workbook includes a **Geo Analysis** dashboard. Use the in-dashboard navigation button to switch from the Drivers view to Geo.
 
 ## Screenshots
 
@@ -68,3 +69,8 @@ Additional screenshots are available in `docs/screenshots/`.
 ## Data notes
 This project uses a sample e-commerce dataset. Raw data is not included in this repository.
 I do not publish client or employer datasets. Additional sample projects using anonymized/synthetic data are in progress.
+
+## More projects
+- [HVAC Operations Analytics](https://github.com/CamScottDA/hvac-operations-powerbi) · Power BI
+- [HR + Talent Acquisition](https://github.com/CamScottDA/HR_TA_Analytics_Dashboard) · Databricks SQL, Tableau
+- [Marketing Funnel Analytics](https://github.com/CamScottDA/Marketing_Dashboard) · Power BI
